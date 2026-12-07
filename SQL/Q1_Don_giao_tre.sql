@@ -7,5 +7,5 @@ SELECT e_c.delivery_status, COUNT(*) AS total_orders,
     ROUND(AVG(e_c.customer_rating * 1.0), 2) AS avg_rating   -- điểm đánh giá trung bình (nhân 1.0 để AVG không bị cắt phần thập phân nếu cột là số nguyên)
 FROM ecommerce_sales_customer AS e_c
 WHERE e_c.order_status = 'Completed' AND e_c.currency = 'USD' -- điều kiện là đơn đó đã thanh toán và dùng tiền 'USD'
-GROUP BY e_c.delivery_status  -- nhóm theo khu vực và đơn vị tiền tệ 
+GROUP BY e_c.delivery_status  -- nhóm theo trạng thái giao hàng
 ORDER BY avg_rating DESC

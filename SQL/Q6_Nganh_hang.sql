@@ -1,4 +1,7 @@
--- Q6: Ngành hàng nào nào doanh thu cao nhưng lợi nhuận mỏng
+-- Q6: Ngành hàng nào có doanh thu cao nhưng lợi nhuận mỏng?
+-- Nguồn chỉ số: orders (order_items), ở cấp dòng sản phẩm; kết quả doanh thu/lợi nhuận
+-- phản ánh nguồn này và không đối chiếu trực tiếp với tổng từ bảng đơn hàng chính.
+-- Phạm vi thương mại: Completed + Paid, USD (theo định nghĩa trong README).
 USE [E-commorce]
 GO
 SELECT p.product_category, 

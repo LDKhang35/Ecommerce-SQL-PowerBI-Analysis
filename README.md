@@ -79,15 +79,16 @@ Chi tiết từng insight: [Docs/Insight.pdf](Docs/Insight.pdf)
 ## ⚙️ Cách chạy lại dự án
 
 1. Tải dữ liệu từ nguồn ở mục Dữ liệu.
-2. Tạo database `E-commorce` trong SQL Server, chạy `sql/schema.sql` để tạo bảng, rồi nạp 4 file CSV vào đúng 4 bảng nêu trên.
-3. Chạy lần lượt các file `sql/Q1` đến `sql/Q6`.
-4. Mở `Dashboard/Dashboard.pbix`, vào *Transform data → Data source settings* và đổi nguồn sang SQL Server của bạn.
+2. Tạo database `E-commorce` trong SQL Server.
+3. Tạo 4 bảng theo cấu trúc các CSV rồi nạp dữ liệu vào các bảng nêu trên. **Repo hiện chưa có DDL tạo bảng:** `SQL/E-commorce.sql` đang rỗng, nên bước này chưa thể chạy lại chỉ bằng các tệp SQL trong repo.
+4. Chạy lần lượt sáu truy vấn `SQL/Q1_Don_giao_tre.sql` đến `SQL/Q6_Nganh_hang.sql`.
+5. Mở `Dashboard/Dashboard.pbix`, vào *Transform data → Data source settings* và đổi nguồn sang SQL Server của bạn.
 
 ## 📁 Cấu trúc thư mục
 
 ```
 ├── README.md
-├── SQL/            schema.sql và 6 file truy vấn Q1 đến Q6
+├── SQL/            E-commorce.sql (hiện rỗng) và 6 file truy vấn Q1 đến Q6
 ├── Dashboard/      Dashboard.pbix
 ├── img/            ảnh chụp 2 trang dashboard
 └── Docs/           insights.pdf 
